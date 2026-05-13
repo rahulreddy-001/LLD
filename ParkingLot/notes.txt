@@ -1,0 +1,35 @@
+Entities
+
+1. Ticket
+    - ID : int
+    - VechileID : string
+    - VechileType : string
+    - EntryTime : time.Time
+    - SlotID : UUID
+    - Status : string
+
+2. Reciept
+    - ID : int
+    - VechileID : string
+    - VechileType : string
+    - EntryTime : time.Time
+    - ExitTime : time.Time
+    - TicketID : int
+    - PaymentID : string
+
+3. Slot
+    - ID : int
+    - FloorID : int
+    - SlotID : int
+    - IsAvailable : bool
+
+4. Payment 
+    - ID : int
+    - Mode : UPI / CARD 
+    - Gateway : PayU / Razorpay
+
+5. Pricing
+    - ID : int
+    - Hourly : float64
+    - Day : float64
+    - VechileType : "string"
